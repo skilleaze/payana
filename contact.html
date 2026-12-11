@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact · Payana</title>
+<meta name="description" content="Tell us about your journey. Enquire about a trip with Payana." />
+<meta property="og:title" content="Contact · Payana" />
+<meta property="og:description" content="Tell us about your journey. Enquire about a trip with Payana." />
+<meta name="theme-color" content="#0E4D52" />
+<link rel="icon" href="logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,700;1,500;1,700&family=Quicksand:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css" />
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Payana home"><img src="logo.png" alt="Payana" /></a>
+    <nav class="nav" aria-label="Main"><a href="index.html" data-page="index.html"><span><span class="en">Home</span><span class="kn">ಮುಖಪುಟ</span></span></a><a href="about.html" data-page="about.html"><span><span class="en">About</span><span class="kn">ನಮ್ಮ ಬಗ್ಗೆ</span></span></a><a href="packages.html" data-page="packages.html"><span><span class="en">Packages</span><span class="kn">ಪ್ಯಾಕೇಜ್‌ಗಳು</span></span></a><a href="destinations.html" data-page="destinations.html"><span><span class="en">Destinations</span><span class="kn">ತಾಣಗಳು</span></span></a><a href="group-journeys.html" data-page="group-journeys.html"><span><span class="en">Group journeys</span><span class="kn">ಗುಂಪು ಪಯಣ</span></span></a><a href="partners.html" data-page="partners.html"><span><span class="en">Partners</span><span class="kn">ಪಾಲುದಾರರು</span></span></a></nav>
+    <div class="head-actions">
+      <button class="toggle" data-toggle-lang aria-label="Switch language"><span class="en">ಕನ್ನಡ</span><span class="kn">English</span></button>
+      <a class="cta-small" href="contact.html"><span class="en">Plan a trip</span><span class="kn">ಪ್ರವಾಸ ಯೋಜಿಸಿ</span></a>
+      <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="menu">
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="packages.html">Packages</a><a href="destinations.html">Destinations</a><a href="group-journeys.html">Group journeys</a><a href="partners.html">Partners</a>
+  <a href="contact.html">Plan a trip</a>
+</div>
+
+<section class="phero" style="min-height:min(64vh,600px);padding:0">
+  <video class="bgv" src="vid/hero.mp4" muted loop playsinline autoplay poster="img/cover.jpg"></video>
+  <div class="panel rv">
+    <div class="crumbs"><a href="index.html">Home</a> / Contact</div>
+    <span class="eyebrow"><span><span class="en">Contact</span><span class="kn">ಸಂಪರ್ಕ</span></span></span>
+    <h1><span><span class="en">Tell us about your journey.</span><span class="kn">ನಿಮ್ಮ ಪಯಣದ ಬಗ್ಗೆ ತಿಳಿಸಿ</span></span></h1>
+    <p class="lead"><span><span class="en">Share a few details and we will reply with ideas and a plan. No obligation, and no booking until you say yes.</span><span class="kn">ಕೆಲವು ವಿವರ ಹಂಚಿಕೊಳ್ಳಿ, ನಾವು ಆಲೋಚನೆ ಮತ್ತು ಯೋಜನೆಯೊಂದಿಗೆ ಉತ್ತರಿಸುತ್ತೇವೆ. ಬಾಧ್ಯತೆ ಇಲ್ಲ, ನೀವು ಹೌದು ಎನ್ನುವವರೆಗೆ ಬುಕ್ಕಿಂಗ್ ಇಲ್ಲ.</span></span></p>
+  </div>
+</section>
+<section ><div class="wrap">
+<div class="grid g2" style="gap:64px;align-items:start">
+  <div class="rv">
+    <span class="eyebrow"><span><span class="en">Enquiry</span><span class="kn">ವಿಚಾರಣೆ</span></span></span>
+    <h2 style="margin-bottom:24px"><span><span class="en">Start with a few details.</span><span class="kn">ಕೆಲವು ವಿವರಗಳೊಂದಿಗೆ ಆರಂಭಿಸಿ.</span></span></h2>
+    <form class="enq" id="enq">
+      <label><span><span class="en">Your name</span><span class="kn">ನಿಮ್ಮ ಹೆಸರು</span></span><input name="name" required autocomplete="name" /></label>
+      <label><span><span class="en">Email</span><span class="kn">ಇಮೇಲ್</span></span><input name="email" type="email" required autocomplete="email" /></label>
+      <label><span><span class="en">Phone (optional)</span><span class="kn">ಫೋನ್ (ಐಚ್ಛಿಕ)</span></span><input name="phone" type="tel" autocomplete="tel" /></label>
+      <label><span><span class="en">Trip type</span><span class="kn">ಪ್ರವಾಸದ ಪ್ರಕಾರ</span></span>
+        <select name="trip">
+          <option>Couples</option><option>Solo</option><option>Families</option><option>Group journey</option><option>World journey</option><option>Partnership</option><option>Not sure yet</option>
+        </select></label>
+      <label><span><span class="en">Travellers</span><span class="kn">ಪ್ರಯಾಣಿಕರು</span></span><input name="travellers" placeholder="e.g. 2 adults" /></label>
+      <label><span><span class="en">Preferred dates</span><span class="kn">ಆದ್ಯತೆಯ ದಿನಾಂಕ</span></span><input name="dates" placeholder="e.g. March, 4 days" /></label>
+      <label class="full"><span><span class="en">Where would you like to go?</span><span class="kn">ಎಲ್ಲಿಗೆ ಹೋಗಲು ಬಯಸುತ್ತೀರಿ?</span></span><input name="where" placeholder="Karnataka, Kerala, Japan..." /></label>
+      <label class="full"><span><span class="en">Anything else we should know</span><span class="kn">ತಿಳಿದಿರಬೇಕಾದ ಇನ್ನೇನಾದರೂ</span></span><textarea name="message"></textarea></label>
+      <div class="full"><button class="btn" type="submit"><span><span class="en">Send enquiry</span><span class="kn">ವಿಚಾರಣೆ ಕಳುಹಿಸಿ</span></span></button></div>
+    </form>
+    <p class="notice"><span><span class="en">Sending opens your email app with these details filled in, so nothing leaves your device until you press send.</span><span class="kn">ಕಳುಹಿಸಿದಾಗ ನಿಮ್ಮ ಇಮೇಲ್ ಆ್ಯಪ್ ಈ ವಿವರಗಳೊಂದಿಗೆ ತೆರೆಯುತ್ತದೆ. ನೀವು ಕಳುಹಿಸುವವರೆಗೆ ಏನೂ ಹೊರಹೋಗುವುದಿಲ್ಲ.</span></span></p>
+  </div>
+  <div class="rv d1">
+    <div class="card" style="margin-bottom:26px">
+      <h3><span><span class="en">Write to us</span><span class="kn">ನಮಗೆ ಬರೆಯಿರಿ</span></span></h3>
+      <p><a class="link" href="mailto:hello@payana.travel">hello@payana.travel</a></p>
+    </div>
+    <div class="card" style="margin-bottom:26px">
+      <h3><span><span class="en">Where we are</span><span class="kn">ನಾವು ಎಲ್ಲಿದ್ದೇವೆ</span></span></h3>
+      <p><span><span class="en">Mangalore, Karnataka, India</span><span class="kn">ಮಂಗಳೂರು, ಕರ್ನಾಟಕ, ಭಾರತ</span></span></p>
+    </div>
+    <div class="ph" style="height:380px;border-radius:20px;background:url('img/mysore.jpg') center/cover no-repeat"></div>
+  </div>
+</div></div></section>
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="big">Payana</div>
+        <p style="margin-top:14px;color:var(--mist)"><span class="en">Journeys from Karnataka, across India and around the world.</span><span class="kn">ಕರ್ನಾಟಕದಿಂದ ಹೊರಟು, ಭಾರತ ಮತ್ತು ಜಗತ್ತಿನಾದ್ಯಂತ ಪಯಣ.</span></p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="packages.html">Packages</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="group-journeys.html">Group journeys</a>
+      </div>
+      <div>
+        <h4>Payana</h4>
+        <a href="about.html">About us</a>
+        <a href="partners.html">Partners</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <a href="mailto:hello@payana.travel">hello@payana.travel</a>
+        <span style="display:block;color:var(--mist);padding:5px 0;font-size:15px">Mangalore, Karnataka</span>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© Payana · <span class="en">Beyond the bend.</span><span class="kn">ತಿರುವಿನ ಆಚೆ.</span></span>
+      <span>Photos: Unsplash</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
